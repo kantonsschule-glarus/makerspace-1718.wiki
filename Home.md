@@ -17,8 +17,11 @@ Wir lernen programmieren. Bevor wir mit programmieren los legen möchten wir wis
 Damit wir die richtige Software entwickeln können, benötigen wir die Anforderungen, Qualitätskriterien und Rahmenbedingungen. Wir sehen erste Methodik, wie man diese systematisch erarbeiten kann.
 
 ### Programmierung. Erster Schritt: Problem analysieren und eine Lösung dafür entwickeln.
+Anhand unseres Roboters versuchen wir einen ersten systematischen Lösungsentwurf. Wir beginnen mit Noun-and-behavior-Extraction schreiben Nomen und Verhalten auf die Wandtafel. Dabei ziehen wir Linien zwischen Nomen und Verhalten und erkennen, welches Nomen welches Verhalten benötigt. Das Nomen Roboter ist verbunden mit wake-up und go-to-goal, Drive ist verbunden mit forward, backward, rotate und stop.
+
 Als zweiter Grundsatz im Computational Thinking: Interfaces (Schnittstellen). Damit die einzelnen kleineren Teile zusammen geführt werden können, werden Schnittstellen benötigt. Wir besprechen Schnittstellen anhand vom Roboter Modell. ZB Schnittstelle zwischen Mensch und Schulzimmer-Türe, 220V Steckdose und Stecker, USB Buchse am Laptop und USB Kabel, Mensch und Robot, Robot und Drive (Drive.h) oder Drive und Motor (I2C, elektrische digitale Impulse wie Morse).
-Als zweiter Grundsatz im Computational Thinking: Information Hiding (Schnittstelle nach aussen bekannt, Implementierung innen verborgen). Wir schneiden dieses Thema knapp an. Wird erst später wichtig.
+
+Als dritter Grundsatz im Computational Thinking: Information Hiding (Schnittstelle nach aussen bekannt, Implementierung innen verborgen). Wir schneiden dieses Thema knapp an. Wird erst später wichtig.
 
 
 #
