@@ -107,9 +107,9 @@ Die Schnittstelle oben wird mit im Robot.cpp implementiert:
 	  Serial.println("Robot waking up..."); 
 	  digitalWrite(awakeIndicatorPin, HIGH);
 	  drive.forward();
-	  delay(25);
+	  delay(1000);
 	  drive.backward();
-	  delay(25);
+	  delay(1000);
 	  Serial.println("Robot awake"); 
 	}
 
@@ -120,6 +120,7 @@ Die Schnittstelle oben wird mit im Robot.cpp implementiert:
 	void Robot::behave(){
 	  Serial.println("Robot read data and behave normal");
 	}
+
 
 
 
