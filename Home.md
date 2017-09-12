@@ -65,6 +65,8 @@ _Computational Thinking_: Abstraction. Patterns. Wir behandeln kurz diese Method
 ### Programmierung. Roboter als konkretes Modell.
 Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Programmiersprache C++. Wir verwenden C++, weil wir Rahmenbedingung R10 berücksichtigen.
 
+Kompletter Code ist [hier abgelegt](https://github.com/kantonsschule-glarus/makerspace-1718/tree/master/lone-wanderer).
+
 Gestartet und getrieben wird der Roboter mittels diesem Arduino Code (aus Datei lone-wanderer.ino):
 
 	#include "Robot.h"
