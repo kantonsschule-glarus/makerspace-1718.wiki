@@ -1,6 +1,9 @@
 # Makerspace-1718 WIKI #
 ### Dieses Wiki zur Dokumentation, was haben wir bisher gelernt.
 
+##Ziel dieses Makerspaces##
+Wir entwickeln Roboter, lernen etwas dazu und haben Spass. Wir eignen uns die Grundlagen in Robotik an und setzen sie projektorientiert ein.
+Wir lernen neben bei das Thema Computational Thinking kennen, bei welchem die Methoden und Prinzipien der Computer-Wissenschaft angewandt werden auf gegebene konkrete Probleme.
 
 ### Grundbestandteile eines Roboters
 Mit dem Scribbler haben wir erste Grundbestandteile der Robotik (Mechanik und Elektrik) kennen gelernt und einen funktionierenden Roboter gebaut aus Karton gebaut. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
@@ -34,7 +37,7 @@ Für unseren ersten Roboter finden wir folgende Anforderungen etc:
 ### Programmierung. Problem analysieren und eine Lösung dafür entwickeln.
 Anhand unseres Roboters versuchen wir einen ersten systematischen Lösungsentwurf. Wir beginnen mit Noun-and-behavior-Extraction schreiben Nomen und Verhalten auf die Wandtafel. Dabei ziehen wir Linien zwischen Nomen und Verhalten und erkennen, welches Nomen welches Verhalten benötigt. Das Nomen Roboter ist verbunden mit wake-up und go-to-goal, Drive ist verbunden mit forward, backward, rotate und stop.
 
-Als zweiter Grundsatz im Computational Thinking: Interfaces (Schnittstellen) and Information Hiding (Schnittstelle nach aussen bekannt, Implementierung innen verborgen). Damit die einzelnen kleineren Teile zusammen geführt werden können, werden Schnittstellen benötigt. Wir besprechen Schnittstellen anhand vom Roboter Modell. ZB Schnittstelle zwischen Mensch und Schulzimmer-Türe, 220V Steckdose und Stecker, USB Buchse am Laptop und USB Kabel, Mensch und Robot, Robot und Drive (Drive.h) oder Drive und Motor (I2C, elektrische digitale Impulse wie Morse).
+_>Computational Thinking_: Interfaces (Schnittstellen) and Information Hiding (Schnittstelle nach aussen bekannt, Implementierung innen verborgen). Damit die einzelnen kleineren Teile zusammen geführt werden können, werden Schnittstellen benötigt. Wir besprechen Schnittstellen anhand vom Roboter Modell. ZB Schnittstelle zwischen Mensch und Schulzimmer-Türe, 220V Steckdose und Stecker, USB Buchse am Laptop und USB Kabel, Mensch und Robot, Robot und Drive (Drive.h) oder Drive und Motor (I2C, elektrische digitale Impulse wie Morse).
 
 ### Programmierung. Roboter als abstraktes Modell.
 Der Lösungsentwurf zeigt folgende Hierarchie:
