@@ -31,29 +31,64 @@ Der Lösungsentwurf zeigt folgende Hierarchie:
 * * * * Motor (right): Verantwortung: Regelt den rechten physikalischen Motor.
 
 ### Programmierung. Roboter als konkretes Modell.
+Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Programmiersprache C++. Wir verwenden C++, weil wir für den mobilen Roboter Hardware einsetzt, welche nur die Ausführung von C++ Code unterstützt wird.
+
+Gestartet und getrieben wird der Roboter mittels diesem Arduino Code:
+	#include "Drive.h"
+
+	#ifndef Robot_h
+	#define Robot_h
+
+	/*
+	 * This is the interface of the robot
+	 */
+	class Robot {
+	  public:
+		Robot();
+		void wakeUp();
+		/**
+		 * Checks the sensors and save sensor-data
+		 */
+		void check();
+		/**
+		 * Behave upon sensor data
+		 */
+		void behave();
+		
+	  private:
+		int awakeIndicatorPin;
+		Drive drive;
+	};
+
+	#endif
+
+
+Die Schnittstelle zum Roboter wird in C++ in einem Header-File deklariert: 
 
 	#include "Robot.h"
-
+	/**
+	 * This is the lone wanderer robot. It's
+	 * purpose in life is to wander around.
+	 * @autor: nils
+	 */
 	Robot robot;
 
 	void setup() {
 	  Serial.begin(9600);
 	  
-	  Serial.println("Lone Wanderer waking up...");
 	  robot.wakeUp();
-	  Serial.println("Lone Wanderer is awake");
 	}
 
 
 	void loop() {
-	  Serial.println("Lone Wanderer checking all sensors and reconfigure for correct behavior");
 	  robot.check();
-	  
-	  Serial.println("Lone Wanderer start behavior");
 	  robot.behave();
 
 	  delay(25);
 	}
+
+
+Die Schnittstelle oben wird mit im Robot.cpp implementiert: 
 
 
 
