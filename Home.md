@@ -108,7 +108,7 @@ Die Schnittstelle zum Roboter wird in C++ in der Header-Datei Robot.h deklariert
 
 
 
-Die Schnittstelle oben wird mit im Robot.cpp implementiert: 
+Die Schnittstelle oben wird in der Datei Robot.cpp implementiert: 
 
 	#include "Arduino.h"
 	#include "Robot.h"
@@ -139,7 +139,46 @@ Die Schnittstelle oben wird mit im Robot.cpp implementiert:
 	  Serial.println("Robot read data and behave normal");
 	}
 
+Die Schnittstelle zum Drive:
+	#ifndef Drive_h
+	#define Drive_h
+	/**
+	 * The drive coordinates the two motors.
+	 * 
+	 */
+	class Drive {
+	  public:
+		Drive();
+		
+		void forward();
+		void backward();
+		void rotate();
+		void stop();
+	};
 
+	#endif
+
+Sowie die erste Implementierung davon:
+	#include "Arduino.h"
+	#include "Drive.h"
+
+	Drive::Drive(){}
+
+	void Drive::forward(){
+	  Serial.println("forward");
+	}
+
+	void Drive::backward(){
+	  Serial.println("backward");
+	}
+
+	void Drive::rotate(){
+	  Serial.println("rotate");
+	}
+
+	void Drive::stop(){
+	  Serial.println("stop");
+	}
 
 
 #
