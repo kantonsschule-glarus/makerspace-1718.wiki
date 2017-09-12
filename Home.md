@@ -31,29 +31,30 @@ Der Lösungsentwurf zeigt folgende Hierarchie:
 * * * * Motor (right): Verantwortung: Regelt den rechten physikalischen Motor.
 
 ### Programmierung. Roboter als konkretes Modell.
-`#include "Robot.h"
 
-Robot robot;
+	#include "Robot.h"
 
-void setup() {
-  Serial.begin(9600);
-  
-  Serial.println("Lone Wanderer waking up...");
-  robot.wakeUp();
-  Serial.println("Lone Wanderer is awake");
-}
+	Robot robot;
+
+	void setup() {
+	  Serial.begin(9600);
+	  
+	  Serial.println("Lone Wanderer waking up...");
+	  robot.wakeUp();
+	  Serial.println("Lone Wanderer is awake");
+	}
 
 
-void loop() {
-  Serial.println("Lone Wanderer checking all sensors and reconfigure for correct behavior");
-  robot.check();
-  
-  Serial.println("Lone Wanderer start behavior");
-  robot.behave();
+	void loop() {
+	  Serial.println("Lone Wanderer checking all sensors and reconfigure for correct behavior");
+	  robot.check();
+	  
+	  Serial.println("Lone Wanderer start behavior");
+	  robot.behave();
 
-  delay(25);
-}
-`
+	  delay(25);
+	}
+
 
 
 #
