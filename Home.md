@@ -49,7 +49,7 @@ Der Lösungsentwurf zeigt folgende Hierarchie:
 * * * * Motor (left): Verantwortung: Regelt den linken physikalischen Motor.
 * * * * Motor (right): Verantwortung: Regelt den rechten physikalischen Motor.
 
-_Computational Thinking_: Abstraction. Modellbildung. Wir nehmen konkrete Dinge und finden abstrakte Begriffe dafür. Wir sehen mögliche und unterschiedliche Abstraktions-Richtungen. Wir finden Überbegriffe oder Gemeinsamkeiten.
+_Computational Thinking_: Abstraction. Modellbildung. Wir nehmen konkrete Dinge und finden abstrakte Begriffe dafür. Wir sehen mögliche und unterschiedliche Abstraktions-Richtungen. Wir finden Überbegriffe oder Gemeinsamkeiten. Beispiel: Nils ist ein Mann, ein Mensch, ein Lebewesen, ..., ein Objekt. Frederic ist ein Mann und ein Schüler. Nina ist eine Frau und eine Schülerin. Frederic und Nina sind Schüler - das haben sie gemeinsam - das wäre ein abstrakterer Begriff für die beiden zusammen mit allen anderen Teilnehmern vom Makerspace Robotik. Wir können einen abstrakten Begriff verwenden, um generischer zu sein. Damit werden wir zwar ungenauer, aber wir erreichen mit einem Begriff mehr Personen. Wir reduzieren die Komplexität.
 
 _Computational Thinking_: Abstraction. Patterns. Wir behandeln kurz diese Methodik um vom Problem zur Lösung zu kommen: 
 * Konkretes Problem -> Abstraktes Problem -> Abstrakte Lösung -> Konkrete Lösung. 
