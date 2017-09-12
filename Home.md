@@ -33,7 +33,7 @@ Der Lösungsentwurf zeigt folgende Hierarchie:
 ### Programmierung. Roboter als konkretes Modell.
 Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Programmiersprache C++. Wir verwenden C++, weil wir für den mobilen Roboter Hardware einsetzt, welche nur die Ausführung von C++ Code unterstützt wird.
 
-Gestartet und getrieben wird der Roboter mittels diesem Arduino Code:
+Gestartet und getrieben wird der Roboter mittels diesem Arduino Code (aus Datei lone-wanderer.ino):
 
 	#include "Robot.h"
 	/**
@@ -58,7 +58,7 @@ Gestartet und getrieben wird der Roboter mittels diesem Arduino Code:
 	}
 
 
-Die Schnittstelle zum Roboter wird in C++ in einem Header-File deklariert: 
+Die Schnittstelle zum Roboter wird in C++ in der Header-Datei Robot.h deklariert: 
 
 	#include "Drive.h"
 
@@ -91,6 +91,35 @@ Die Schnittstelle zum Roboter wird in C++ in einem Header-File deklariert:
 
 
 Die Schnittstelle oben wird mit im Robot.cpp implementiert: 
+
+	#include "Arduino.h"
+	#include "Robot.h"
+	#include "Drive.h"
+
+	Robot::Robot()
+	: awakeIndicatorPin(13),
+	  drive()
+	{
+	  pinMode(awakeIndicatorPin, OUTPUT);
+	}
+
+	void Robot::wakeUp(){ 
+	  Serial.println("Robot waking up..."); 
+	  digitalWrite(awakeIndicatorPin, HIGH);
+	  drive.forward();
+	  delay(25);
+	  drive.backward();
+	  delay(25);
+	  Serial.println("Robot awake"); 
+	}
+
+	void Robot::check(){
+	  Serial.println("Robot check sensors and save data");
+	}
+
+	void Robot::behave(){
+	  Serial.println("Robot read data and behave normal");
+	}
 
 
 
