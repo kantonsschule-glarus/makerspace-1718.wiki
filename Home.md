@@ -34,6 +34,7 @@ Der Lösungsentwurf zeigt folgende Hierarchie:
 Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Programmiersprache C++. Wir verwenden C++, weil wir für den mobilen Roboter Hardware einsetzt, welche nur die Ausführung von C++ Code unterstützt wird.
 
 Gestartet und getrieben wird der Roboter mittels diesem Arduino Code:
+
 	#include "Robot.h"
 	/**
 	 * This is the lone wanderer robot. It's
