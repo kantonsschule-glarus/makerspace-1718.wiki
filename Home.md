@@ -24,8 +24,9 @@ Als zweiter Grundsatz im Computational Thinking: Interfaces (Schnittstellen) and
 ### Programmierung. Roboter als abstraktes Modell.
 Der Lösungsentwurf zeigt folgende Hierarchie:
 
-* MeinRoboter. Verantwortung: Roboter Hardware initialisieren und Roboter Logik starten (Robot).* Robot. Verantwortung: Definiert das aktuelle Verhalten. 
-* * * Drive. Verantwortung: Koordiniert die beiden Motoren.
+* MeinRoboter. Verantwortung: Roboter Hardware initialisieren und Roboter Logik starten. Kollaborator: Robot.
+* * Robot. Verantwortung: Definiert das aktuelle Verhalten. Kollaborator: Drive.
+* * * Drive. Verantwortung: Koordiniert die beiden Motoren. Kollaborator: Motor.
 * * * * Motor (left): Verantwortung: Regelt den linken physikalischen Motor.
 * * * * Motor (right): Verantwortung: Regelt den rechten physikalischen Motor.
 
