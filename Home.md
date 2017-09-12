@@ -3,17 +3,18 @@
 
 
 ### Grundbestandteile eines Roboters
-In den ersten Makerspaces haben wir die Grundbestandteile eines Roboters kennen gelernt. Mit dem Scribbler haben wir die Grundbestandteile Mechanik und Elektrik kennen gelernt und einen funktionierenden Roboter gebaut aus Karton gebaut. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
-
-Als erster Grundsatz im Computational Thinking: Divide and Conquer (Teile und Herrsche). Wir teilen ein komplexes Problem auf in kleinere einfache Probleme und fügen alles wieder zu einem Ganzen zusammen.
+Mit dem Scribbler haben wir erste Grundbestandteile der Robotik (Mechanik und Elektrik) kennen gelernt und einen funktionierenden Roboter gebaut aus Karton gebaut. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
 
 Im dritten Makerspace Robotik haben wir den ersten Kontakt mit dem weiteren Grundbestandteil Programmierung erhalten und gesehen, wie eine Programmiersprache ausschaut (Text), wie man die bearbeitet (Entwicklungsumgebung, IDE) und auf einen Mikrocontroller (Arduino) überträgt.
+
+Wir lernen den ersten Grundsatz im Computational Thinking kennen: Divide and Conquer (Teile und Herrsche). Wir teilen ein komplexes Problem auf in kleinere einfache Probleme - lösen diese kleineren Probleme und fügen alle Lösungen wieder zu einer Gesamtlösung zusammen.
 
 ### Programmierung. Erster Schritt: Problem verstehen.
 Wir lernen programmieren. Bevor wir mit programmieren los legen möchten wir wissen, was das Ziel ist und welche Anforderungen wir haben. Es ist wichtig, dass wir ein gemeinsames Verständnis erhalten, was wir konkret programmieren sollen. Wir lernen den Unterschied kennen: 
 * Wir haben die richtige Software entwickelt. 
 * Wir haben die Software richtig entwickelt.
-Damit wir die richtige Software entwickeln können, benötigen wir die Anforderungen, Qualitätskriterien und Rahmenbedingungen. 
+
+Damit wir die richtige Software entwickeln können, benötigen wir die Anforderungen, Qualitätskriterien und Rahmenbedingungen. Wir sehen erste Methodik, wie man diese systematisch erarbeiten kann.
 
 ### Programmierung. Erster Schritt: Problem analysieren und eine Lösung dafür entwickeln.
 Als zweiter Grundsatz im Computational Thinking: Interfaces (Schnittstellen). Damit die einzelnen kleineren Teile zusammen geführt werden können, werden Schnittstellen benötigt. Wir besprechen Schnittstellen anhand vom Roboter Modell. ZB Schnittstelle zwischen Mensch und Schulzimmer-Türe, 220V Steckdose und Stecker, USB Buchse am Laptop und USB Kabel, Mensch und Robot, Robot und Drive (Drive.h) oder Drive und Motor (I2C, elektrische digitale Impulse wie Morse).
