@@ -7,7 +7,7 @@ Wir entwickeln Roboter, lernen etwas dazu und haben Spass. Wir eignen uns die Gr
 Wir lernen neben bei das Thema _Computational Thinking_ kennen, bei welchem die Methoden und Prinzipien der Computer-Wissenschaft angewandt werden.
 
 ### Grundbestandteile eines Roboters
-Mit dem Scribbler haben wir erste Grundbestandteile der Robotik (Mechanik und Elektrik) kennen gelernt und einen funktionierenden Roboter gebaut aus Karton gebaut. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
+Mit dem Scribbler haben wir erste Grundbestandteile der Robotik (Mechanik und Elektrik) kennen gelernt und einen funktionierenden Roboter gebaut aus Karton. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
 
 Im dritten Makerspace Robotik haben wir den ersten Kontakt mit dem weiteren Grundbestandteil Programmierung erhalten und gesehen, wie eine Programmiersprache ausschaut (Text), wie man die bearbeitet (Entwicklungsumgebung, IDE) und auf einen Mikrocontroller (Arduino) überträgt.
 
