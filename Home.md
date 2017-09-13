@@ -76,7 +76,7 @@ Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Program
 
 Kompletter Code ist [hier abgelegt](https://github.com/kantonsschule-glarus/makerspace-1718/tree/master/lone-wanderer).
 
-Gestartet und getrieben wird der Roboter mittels diesem Arduino Code (aus Datei lone-wanderer.ino):
+Gestartet und getrieben wird der Roboter mittels diesem Arduino Code (aus Datei [lone-wanderer.ino](https://github.com/kantonsschule-glarus/makerspace-1718/blob/master/lone-wanderer/lone-wanderer.ino)):
 
 	#include "Robot.h"
 	/**
@@ -101,7 +101,7 @@ Gestartet und getrieben wird der Roboter mittels diesem Arduino Code (aus Datei 
 	}
 
 
-Die Schnittstelle zum Roboter wird in C++ in der Header-Datei Robot.h deklariert: 
+Die Schnittstelle zum Roboter wird in C++ in der Header-Datei [Robot.h](https://github.com/kantonsschule-glarus/makerspace-1718/blob/master/lone-wanderer/Robot.h) deklariert: 
 
 	#include "Drive.h"
 
@@ -133,7 +133,7 @@ Die Schnittstelle zum Roboter wird in C++ in der Header-Datei Robot.h deklariert
 
 
 
-Die Schnittstelle oben wird in der Datei Robot.cpp implementiert: 
+Die Schnittstelle oben wird in der Datei [Robot.cpp](https://github.com/kantonsschule-glarus/makerspace-1718/blob/master/lone-wanderer/Robot.cpp) implementiert: 
 
 	#include "Arduino.h"
 	#include "Robot.h"
@@ -164,7 +164,7 @@ Die Schnittstelle oben wird in der Datei Robot.cpp implementiert:
 	  Serial.println("Robot read data and behave normal");
 	}
 
-Die Schnittstelle zum Drive in der Datei Drive.h:
+Die Schnittstelle zum Drive in der Datei [Drive.h](https://github.com/kantonsschule-glarus/makerspace-1718/blob/master/lone-wanderer/Drive.h):
 
 	#ifndef Drive_h
 	#define Drive_h
@@ -184,7 +184,7 @@ Die Schnittstelle zum Drive in der Datei Drive.h:
 
 	#endif
 
-Sowie die erste Implementierung davon in der Datei Drive.cpp:
+Sowie die erste Implementierung davon in der Datei [Drive.cpp](https://github.com/kantonsschule-glarus/makerspace-1718/blob/master/lone-wanderer/Drive.cpp):
 
 	#include "Arduino.h"
 	#include "Drive.h"
