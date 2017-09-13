@@ -63,7 +63,7 @@ _Computational Thinking_: Abstraction. Patterns. Wir behandeln kurz diese Method
 * Mathe-Beispiel: Konkretes Problem `y = 1/2*(w + q)^2` -> Abstraktes Problem: Binomische Formel `y=(a + b)^2` -> Abstrakte Lösung: `y = a^2 + 2ab + b` -> Konkrete Lösung: `y = 1/2*(w^2 + 2wq + q)`
 
 ### Programmierung. Training 1
-Wenn du etwas programmieren üben willst: [Übung 1: Spiel mit Code](https://github.com/kantonsschule-glarus/makerspace-1718/wiki/Training-1:-Spiel-mit-Code)
+Wenn du etwas programmieren üben willst: [Training 1: Spiel mit Code](https://github.com/kantonsschule-glarus/makerspace-1718/wiki/Training-1:-Spiel-mit-Code)
 
 ### Programmierung. Roboter als konkretes Modell.
 Das abstrakte Modell wird übersetzt in ein konkretes Modell mittels der Programmiersprache C++. Wir verwenden C++, weil wir Rahmenbedingung R10 berücksichtigen.
