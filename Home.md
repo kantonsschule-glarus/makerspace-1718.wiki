@@ -164,7 +164,7 @@ Die Schnittstelle oben wird in der Datei Robot.cpp implementiert:
 	  Serial.println("Robot read data and behave normal");
 	}
 
-Die Schnittstelle zum Drive:
+Die Schnittstelle zum Drive in der Datei Drive.h:
 
 	#ifndef Drive_h
 	#define Drive_h
@@ -184,7 +184,7 @@ Die Schnittstelle zum Drive:
 
 	#endif
 
-Sowie die erste Implementierung davon:
+Sowie die erste Implementierung davon in der Datei Drive.cpp:
 
 	#include "Arduino.h"
 	#include "Drive.h"
