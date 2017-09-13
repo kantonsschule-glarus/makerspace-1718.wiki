@@ -62,7 +62,7 @@ _Computational Thinking_: Abstraction. Patterns. Wir behandeln kurz diese Method
 * Konkretes Problem -> Abstraktes Problem -> Abstrakte Lösung -> Konkrete Lösung. 
 * Mathe-Beispiel: Konkretes Problem `y = 1/2*(w + q)^2` -> Abstraktes Problem: Binomische Formel `y=(a + b)^2` -> Abstrakte Lösung: `y = a^2 + 2ab + b` -> Konkrete Lösung: `y = 1/2*(w^2 + 2wq + q)`
 
-### Programmierung. Übung 1
+### Programmierung. Training 1
 Wenn du etwas programmieren üben willst: [Übung 1: Spiel mit Code](https://github.com/kantonsschule-glarus/makerspace-1718/wiki/%C3%9Cbung-1:-Spiel-mit-Code)
 
 ### Programmierung. Roboter als konkretes Modell.
